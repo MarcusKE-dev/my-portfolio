@@ -523,7 +523,7 @@ footer {
   font-size: 14px;
   font-weight: 600;
   letter-spacing: .01em;
-  color: var(--blue);
+  color: var(--text1);
   text-decoration: none;
 }
 .footer-brand::after {

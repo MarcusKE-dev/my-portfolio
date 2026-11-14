@@ -18,7 +18,22 @@ footer :focus-visible { outline:2px solid var(--blue); outline-offset:4px; }
 .inner-page section { padding:38px 0; background:transparent; }
 .inner-page p { margin-bottom:18px; }
 .inner-page .prose { max-width:780px; }
-.inner-page main a:not([class*="btn"]):not(.pc-cta) { color:var(--blue); text-underline-offset:4px; }
+.inner-page main :is(p, li, dd) a:not([class*="btn"]):not(.pc-cta) {
+  color:var(--text1);
+  text-decoration-color:var(--text2);
+  text-decoration-thickness:1px;
+  text-underline-offset:4px;
+  transition:color .2s ease, text-decoration-color .2s ease;
+}
+.inner-page main :is(p, li, dd) a:not([class*="btn"]):not(.pc-cta):hover,
+.inner-page main :is(p, li, dd) a:not([class*="btn"]):not(.pc-cta):focus-visible {
+  text-decoration-color:var(--text1);
+}
+.inner-page main :is(p, li, dd) a:focus-visible {
+  outline:2px solid var(--text1);
+  outline-offset:3px;
+  border-radius:2px;
+}
 .inner-page ul, .inner-page ol { padding-left:24px; }
 .inner-page li { margin-bottom:10px; }
 .inner-page .breadcrumbs ol { padding-left:0; }
