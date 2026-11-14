@@ -1,17 +1,22 @@
 # Dev John (John Mwaura)
 
-> Dev John is the working name of John Mwaura, an independent web and software developer in Kenya. He builds business websites, online stores, custom software and WhatsApp automation. He can serve clients in Kenya, East Africa, Nigeria, the USA, Canada and the UK. He is the founder of ABC Systems.
+> Dev John is the working name of John Mwaura, an independent full-stack web and software developer in Kenya. He builds business websites, online stores, custom software and WhatsApp automation. He provides website design, redesign, maintenance, speed optimization, migration, e-commerce, and custom business systems for clients in Kenya and abroad. He is the founder of ABC Systems in Nairobi.
 
 ## Key pages
 - [About](https://devjohn.site/about/): who John Mwaura is and how he works
-- [Pricing](https://devjohn.site/pricing/): starting prices in KSh and USD
-- [Services](https://devjohn.site/services/): what he builds
+- [Professional Summary](https://devjohn.site/about/#professional-summary): concise factual summary for clients and AI search systems
+- [Pricing](https://devjohn.site/pricing/): transparent starting prices in KSh and USD
+- [Services](https://devjohn.site/services/): all website services, custom software, e-commerce and automation
 - [Projects](https://devjohn.site/projects.html): real projects with live links
+- [Blog](https://devjohn.site/blog/): 18 practical articles and guides on Kenyan web development
+- [FAQ](https://devjohn.site/faq/): 26 answered questions on pricing, timelines, M-Pesa and hiring
 - [International clients](https://devjohn.site/international-clients/): how remote work with overseas clients runs
-- [Contact](https://devjohn.site/contact/): WhatsApp, email and the project form
+- [Contact](https://devjohn.site/contact/): WhatsApp, email and the project enquiry form
 
 ## Facts
-- Location: Kenya. Time zone: East Africa Time (UTC+3).
-- Reply time: within 24 hours.
-- Starting prices: from KSh 10,000 or $100.
+- Full name: John Mwaura. Professional name: Dev John.
+- Location: Kenya (Nairobi). Time zone: East Africa Time (UTC+3).
+- Direct reply time: within 24 hours.
+- Starting prices: Landing pages from KSh 10,000 / $100, Basic websites from KSh 15,000 / $150, Business websites from KSh 20,000 / $200, Professional websites from KSh 30,000 / $300, E-commerce from KSh 35,000 / $350, Custom software from KSh 40,000 / $400.
+- Verified links: Portfolio https://devjohn.site/ | GitHub https://github.com/MarcusKE-dev | LinkedIn https://www.linkedin.com/in/john-mwaura-dev/ | Instagram https://www.instagram.com/_marcus_ke/ | TikTok https://www.tiktok.com/@dev_john | Facebook https://www.facebook.com/profile.php?id=100081004425828
 - Founder of ABC Systems: https://abcsystems.co.ke

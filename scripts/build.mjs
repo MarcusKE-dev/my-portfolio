@@ -35,12 +35,24 @@ export function graph(page,content='') {
   web.mainEntity={'@id':url+'#catalog'};
  }
  if(page.schemaType==='Service') {
-  let indexes=page.slug.endsWith('web-development')?[0,1,2,3]:page.slug.endsWith('ecommerce-development')?[4]:[5,6];
+  let indexes=[0,1,2,3];
+  if(page.slug.endsWith('landing-page-design')) indexes=[0];
+  else if(page.slug.endsWith('ecommerce-development')) indexes=[4];
+  else if(page.slug.endsWith('custom-software-development')||page.slug.endsWith('whatsapp-automation')) indexes=[5,6];
+  else if(page.slug.includes('redesign')||page.slug.includes('maintenance')||page.slug.includes('optimization')||page.slug.includes('repairs')||page.slug.includes('migration')) indexes=[1,2,3];
   const selected=offers().filter(o=>indexes.some(i=>o['@id'].startsWith(ORIGIN+'/pricing/#offer-'+i)));
   g.push(...selected,{'@type':'Service','@id':url+'#service',name:page.h1,url,description:page.description,provider:{'@id':ORIGIN+'/#john'},areaServed:AREAS.map(name=>({'@type':'Country',name})),offers:selected.map(o=>({'@id':o['@id']}))});
   web.mainEntity={'@id':url+'#service'};
  }
+ if(type==='Article'||type==='BlogPosting') {
+  web.headline=page.h1;
+  web.datePublished=page.datePublished||'2026-11-01';
+  web.dateModified=page.dateModified||page.datePublished||'2026-11-01';
+  web.publisher={'@id':ORIGIN+'/#john'};
+  web.image=ORIGIN+(page.image||'/images/og-default.png');
+ }
  if(page.slug==='services') { const list={'@type':'ItemList','@id':url+'#services',itemListElement:SERVICES.map((name,i)=>({'@type':'ListItem',position:i+1,name}))}; g.push(list);web.mainEntity={'@id':list['@id']}; }
+ if(page.slug==='blog') { const blogPages=pages.filter(p=>p.slug.startsWith('blog/')); const list={'@type':'ItemList','@id':url+'#articles',itemListElement:blogPages.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.h1,url:p.canonical}))}; g.push(list);web.mainEntity={'@id':list['@id']}; }
  if(page.slug==='projects') {
   g.push(...projectData.map((p,i)=>({'@type':'CreativeWork','@id':url+'#'+p.anchor,name:p.name,description:p.description,url:p.links.find(l=>!l.includes('github'))||p.links[0],image:ORIGIN+p.image,creator:{'@id':ORIGIN+'/#john'}})));
   g.push({'@type':'ItemList','@id':url+'#projects',itemListElement:projectData.map((p,i)=>({'@type':'ListItem',position:i+1,item:{'@id':url+'#'+p.anchor}}))});web.mainEntity={'@id':url+'#projects'};
@@ -72,7 +84,7 @@ function lastmod(file,sources=[]) {
 const existing=[{canonical:ORIGIN+'/',output:'index.html'},{canonical:ORIGIN+'/projects.html',output:'projects.html'}];
 const urls=[...existing,...built.filter(p=>p.indexable)];
 await writeFile('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(p=>'  <url><loc>'+p.canonical+'</loc><lastmod>'+lastmod(p.output,p.slug?['src/content/'+p.slug+'.html','src/pages.json','src/site.mjs','src/partials','scripts/build.mjs']:[])+'</lastmod></url>').join('\n')+'\n</urlset>\n');
-await writeFile('llms.txt',`# Dev John (John Mwaura)\n\n> Dev John is the working name of John Mwaura, an independent web and software developer in ${LOCATION}. He builds business websites, online stores, custom software and WhatsApp automation. He can serve clients in Kenya, East Africa, Nigeria, the USA, Canada and the UK. He is the founder of ABC Systems.\n\n## Key pages\n- [About](${ORIGIN}/about/): who John Mwaura is and how he works\n- [Pricing](${ORIGIN}/pricing/): starting prices in KSh and USD\n- [Services](${ORIGIN}/services/): what he builds\n- [Projects](${ORIGIN}/projects.html): real projects with live links\n- [International clients](${ORIGIN}/international-clients/): how remote work with overseas clients runs\n- [Contact](${ORIGIN}/contact/): WhatsApp, email and the project form\n\n## Facts\n- Location: ${LOCATION}. Time zone: East Africa Time (UTC+3).\n- Reply time: within 24 hours.\n- Starting prices: from KSh 10,000 or $100.\n- Founder of ABC Systems: https://abcsystems.co.ke\n`);
+await writeFile('llms.txt',`# Dev John (John Mwaura)\n\n> Dev John is the working name of John Mwaura, an independent full-stack web and software developer in ${LOCATION}. He builds business websites, online stores, custom software and WhatsApp automation. He provides website design, redesign, maintenance, speed optimization, migration, e-commerce, and custom business systems for clients in Kenya and abroad. He is the founder of ABC Systems in Nairobi.\n\n## Key pages\n- [About](${ORIGIN}/about/): who John Mwaura is and how he works\n- [Professional Summary](${ORIGIN}/about/#professional-summary): concise factual summary for clients and AI search systems\n- [Pricing](${ORIGIN}/pricing/): transparent starting prices in KSh and USD\n- [Services](${ORIGIN}/services/): all website services, custom software, e-commerce and automation\n- [Projects](${ORIGIN}/projects.html): real projects with live links\n- [Blog](${ORIGIN}/blog/): 18 practical articles and guides on Kenyan web development\n- [FAQ](${ORIGIN}/faq/): 26 answered questions on pricing, timelines, M-Pesa and hiring\n- [International clients](${ORIGIN}/international-clients/): how remote work with overseas clients runs\n- [Contact](${ORIGIN}/contact/): WhatsApp, email and the project enquiry form\n\n## Facts\n- Full name: John Mwaura. Professional name: Dev John.\n- Location: ${LOCATION} (Nairobi). Time zone: East Africa Time (UTC+3).\n- Direct reply time: within 24 hours.\n- Starting prices: Landing pages from KSh 10,000 / $100, Basic websites from KSh 15,000 / $150, Business websites from KSh 20,000 / $200, Professional websites from KSh 30,000 / $300, E-commerce from KSh 35,000 / $350, Custom software from KSh 40,000 / $400.\n- Verified links: Portfolio https://devjohn.site/ | GitHub https://github.com/MarcusKE-dev | LinkedIn https://www.linkedin.com/in/john-mwaura-dev/ | Instagram https://www.instagram.com/_marcus_ke/ | TikTok https://www.tiktok.com/@dev_john | Facebook https://www.facebook.com/profile.php?id=100081004425828\n- Founder of ABC Systems: https://abcsystems.co.ke\n`);
 const full=[];
 for(const p of existing) {
  const h=await read(p.output);

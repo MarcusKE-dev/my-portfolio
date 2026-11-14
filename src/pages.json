@@ -184,6 +184,230 @@
     "indexable": true
   },
   {
+    "slug": "services/website-design",
+    "title": "Website Design in Kenya: Clean, Modern Layouts | Dev John",
+    "description": "Professional website design in Kenya by John Mwaura. Modern, responsive layouts designed for small businesses and brands. Packages from KSh 10,000 or $100.",
+    "h1": "Website design in Kenya",
+    "canonical": "https://devjohn.site/services/website-design/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website design in Kenya",
+        "url": "/services/website-design/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/website-redesign",
+    "title": "Website Redesign Services in Kenya | Dev John",
+    "description": "Modernize your outdated business website with cleaner layouts, faster load speeds and mobile-first responsive design. Quotes from KSh 15,000 or $150.",
+    "h1": "Website redesign services",
+    "canonical": "https://devjohn.site/services/website-redesign/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website redesign services",
+        "url": "/services/website-redesign/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/website-maintenance",
+    "title": "Website Maintenance Services in Kenya | Dev John",
+    "description": "Reliable website maintenance in Kenya: routine updates, bug fixes, security monitoring and content edits by John Mwaura. Keep your site safe and fast.",
+    "h1": "Website maintenance services",
+    "canonical": "https://devjohn.site/services/website-maintenance/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website maintenance services",
+        "url": "/services/website-maintenance/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/website-optimization",
+    "title": "Website Speed and SEO Optimization in Kenya | Dev John",
+    "description": "Speed up your slow website and fix technical SEO issues. Core Web Vitals, asset compression, clean code and fast mobile loading by developer John Mwaura.",
+    "h1": "Website speed and SEO optimization",
+    "canonical": "https://devjohn.site/services/website-optimization/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website speed and SEO optimization",
+        "url": "/services/website-optimization/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/website-repairs",
+    "title": "Website Repair and Troubleshooting in Kenya | Dev John",
+    "description": "Fix broken web pages, server errors, broken layouts, contact forms and database connection issues in Kenya. Quick diagnosis and direct developer repairs.",
+    "h1": "Website repair and troubleshooting",
+    "canonical": "https://devjohn.site/services/website-repairs/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website repair and troubleshooting",
+        "url": "/services/website-repairs/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/website-migration",
+    "title": "Website Migration and Hosting Transfer Kenya | Dev John",
+    "description": "Safely move your business website, domain, files and databases between hosting providers with zero downtime and preserved SEO rankings. Handled by Dev John.",
+    "h1": "Website migration services",
+    "canonical": "https://devjohn.site/services/website-migration/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Website migration services",
+        "url": "/services/website-migration/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/landing-page-design",
+    "title": "Landing Page Design in Kenya from KSh 10,000 | Dev John",
+    "description": "High-converting single-page landing page design in Kenya for marketing campaigns, product launches and lead capture. Fast, mobile-ready from KSh 10,000 ($100).",
+    "h1": "Landing page design in Kenya",
+    "canonical": "https://devjohn.site/services/landing-page-design/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Landing page design in Kenya",
+        "url": "/services/landing-page-design/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "services/hosting-and-domain-setup",
+    "title": "Domain Registration and Hosting Setup Kenya | Dev John",
+    "description": "Help with Kenyan .co.ke and international domain registration, DNS records, SSL certificates and secure cloud hosting configuration. Clear technical guidance.",
+    "h1": "Hosting and domain setup",
+    "canonical": "https://devjohn.site/services/hosting-and-domain-setup/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Services",
+        "url": "/services/"
+      },
+      {
+        "name": "Hosting and domain setup",
+        "url": "/services/hosting-and-domain-setup/"
+      }
+    ],
+    "schemaType": "Service",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
     "slug": "web-developer-kenya",
     "title": "Web Developer in Kenya | Dev John (John Mwaura)",
     "description": "Hire a web developer in Kenya for business websites, M-Pesa shops and custom software. Prices in KSh, WhatsApp contact and a reply within 24 hours.",
@@ -374,5 +598,569 @@
       "stack": false
     },
     "indexable": false
+  },
+  {
+    "slug": "blog",
+    "title": "Web and Software Insights Blog | Dev John Kenya",
+    "description": "Practical guides and insights on website design, e-commerce, custom software, M-Pesa integration, and web performance in Kenya by developer John Mwaura.",
+    "h1": "Articles and guides on web development",
+    "canonical": "https://devjohn.site/blog/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      }
+    ],
+    "schemaType": "CollectionPage",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/how-much-does-it-cost-to-build-a-website-in-kenya",
+    "title": "Website Development Cost in Kenya: 2026 Guide | Dev John",
+    "description": "How much does building a website cost in Kenya? Compare pricing from KSh 10,000 for landing pages to custom software, plus domain and hosting costs.",
+    "h1": "How much does it cost to build a website in Kenya?",
+    "canonical": "https://devjohn.site/blog/how-much-does-it-cost-to-build-a-website-in-kenya/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "How much does it cost to build a website in Kenya?",
+        "url": "/blog/how-much-does-it-cost-to-build-a-website-in-kenya/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/what-should-a-business-website-include",
+    "title": "What Every Business Website Must Include | Dev John",
+    "description": "Essential elements every business website needs: clear service descriptions, mobile navigation, direct WhatsApp buttons, fast hosting and trust signals.",
+    "h1": "What should a business website include?",
+    "canonical": "https://devjohn.site/blog/what-should-a-business-website-include/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "What should a business website include?",
+        "url": "/blog/what-should-a-business-website-include/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/why-every-business-needs-a-professional-website",
+    "title": "Why Your Business Needs a Professional Website | Dev John",
+    "description": "Why relying only on social media risks your business. Discover how an independent website builds credibility, captures Google searches and drives sales.",
+    "h1": "Why every business needs a professional website",
+    "canonical": "https://devjohn.site/blog/why-every-business-needs-a-professional-website/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Why every business needs a professional website",
+        "url": "/blog/why-every-business-needs-a-professional-website/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/website-design-vs-website-development-difference",
+    "title": "Website Design vs Development: What Is the Difference?",
+    "description": "Understand the difference between website design and website development, how visual layout connects to code, and what your Kenyan business actually needs.",
+    "h1": "Website design vs website development",
+    "canonical": "https://devjohn.site/blog/website-design-vs-website-development-difference/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Website design vs website development",
+        "url": "/blog/website-design-vs-website-development-difference/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/when-should-you-redesign-your-business-website",
+    "title": "When to Redesign Your Business Website | Dev John Kenya",
+    "description": "Key signs your company website needs a redesign: slow mobile loading, outdated layouts, low enquiry rates, and how to revamp without losing search rank.",
+    "h1": "When should you redesign your business website?",
+    "canonical": "https://devjohn.site/blog/when-should-you-redesign-your-business-website/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "When should you redesign your business website?",
+        "url": "/blog/when-should-you-redesign-your-business-website/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/why-website-maintenance-is-important",
+    "title": "Why Website Maintenance Is Vital for Business | Dev John",
+    "description": "What happens when websites are neglected? Discover why regular security checks, database backups, bug fixes, and content updates protect your revenue.",
+    "h1": "Why website maintenance is important",
+    "canonical": "https://devjohn.site/blog/why-website-maintenance-is-important/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Why website maintenance is important",
+        "url": "/blog/why-website-maintenance-is-important/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/how-much-does-ecommerce-website-development-cost-in-kenya",
+    "title": "E-commerce Website Cost in Kenya with M-Pesa | Dev John",
+    "description": "How much does an e-commerce website cost in Kenya? Pricing from KSh 35,000, M-Pesa Daraja payment integration, product catalogues, and checkout workflows.",
+    "h1": "How much does e-commerce website development cost?",
+    "canonical": "https://devjohn.site/blog/how-much-does-ecommerce-website-development-cost-in-kenya/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "How much does e-commerce website development cost?",
+        "url": "/blog/how-much-does-ecommerce-website-development-cost-in-kenya/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/what-features-should-an-online-store-have",
+    "title": "Essential Features Every Online Store Should Have | Dev John",
+    "description": "The essential features required for a successful online store in Kenya, from mobile-ready catalogues and M-Pesa checkout to order notification workflows.",
+    "h1": "What features should an online store have?",
+    "canonical": "https://devjohn.site/blog/what-features-should-an-online-store-have/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "What features should an online store have?",
+        "url": "/blog/what-features-should-an-online-store-have/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/custom-coded-websites-vs-wordpress-kenya",
+    "title": "Custom Code vs WordPress for Kenyan Websites | Dev John",
+    "description": "Comparing custom-coded websites with WordPress for businesses in Kenya: speed, security, maintenance overhead, plugin risks, and long-term costs explained.",
+    "h1": "Custom-coded websites vs WordPress",
+    "canonical": "https://devjohn.site/blog/custom-coded-websites-vs-wordpress-kenya/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Custom-coded websites vs WordPress",
+        "url": "/blog/custom-coded-websites-vs-wordpress-kenya/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/why-businesses-need-custom-software",
+    "title": "Why Modern Businesses Need Custom Software | Dev John",
+    "description": "When off-the-shelf software falls short, custom web applications solve exact operational bottlenecks, reduce manual entry, and eliminate recurring fees.",
+    "h1": "Why businesses need custom software",
+    "canonical": "https://devjohn.site/blog/why-businesses-need-custom-software/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Why businesses need custom software",
+        "url": "/blog/why-businesses-need-custom-software/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/how-mpesa-integration-works-on-business-websites",
+    "title": "How M-Pesa Integration Works on Websites | Dev John",
+    "description": "How Safaricom M-Pesa Daraja STK Push API integrates with business websites and online stores in Kenya, providing instant, automated payment verification.",
+    "h1": "How M-Pesa integration works on business websites",
+    "canonical": "https://devjohn.site/blog/how-mpesa-integration-works-on-business-websites/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "How M-Pesa integration works on business websites",
+        "url": "/blog/how-mpesa-integration-works-on-business-websites/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/why-website-speed-matters-for-businesses",
+    "title": "Why Website Speed Matters for Kenyan Businesses | Dev John",
+    "description": "How page loading speeds impact mobile bounce rates, customer conversions, and Google rankings in Kenya, with practical steps to optimize web performance.",
+    "h1": "Why website speed matters for businesses",
+    "canonical": "https://devjohn.site/blog/why-website-speed-matters-for-businesses/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Why website speed matters for businesses",
+        "url": "/blog/why-website-speed-matters-for-businesses/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/how-to-choose-a-website-developer-in-kenya",
+    "title": "How to Choose a Web Developer in Kenya | Dev John Guide",
+    "description": "What to look for when hiring a web developer in Kenya: reviewing real portfolios, clear pricing, code quality, communication, and ongoing support terms.",
+    "h1": "How to choose a website developer in Kenya",
+    "canonical": "https://devjohn.site/blog/how-to-choose-a-website-developer-in-kenya/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "How to choose a website developer in Kenya",
+        "url": "/blog/how-to-choose-a-website-developer-in-kenya/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/what-is-a-custom-business-management-system",
+    "title": "What Is a Custom Business Management System? | Dev John",
+    "description": "Understand what custom business management software is, how it unifies client records, inventory, and finances, and when your company should build one.",
+    "h1": "What is a custom business management system?",
+    "canonical": "https://devjohn.site/blog/what-is-a-custom-business-management-system/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "What is a custom business management system?",
+        "url": "/blog/what-is-a-custom-business-management-system/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/why-a-business-needs-a-proper-website-administration-dashboard",
+    "title": "Why Businesses Need an Admin Dashboard | Dev John Kenya",
+    "description": "Why an intuitive website administration dashboard is vital for managing orders, products, client leads, and internal business records securely.",
+    "h1": "Why your business needs an admin dashboard",
+    "canonical": "https://devjohn.site/blog/why-a-business-needs-a-proper-website-administration-dashboard/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Why your business needs an admin dashboard",
+        "url": "/blog/why-a-business-needs-a-proper-website-administration-dashboard/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/website-hosting-and-domain-names-explained-for-business-owners",
+    "title": "Web Hosting & Domain Names Explained Simply | Dev John",
+    "description": "A plain-English guide to domain registration (.co.ke vs .com), DNS, cloud web hosting, and SSL certificates for business owners in Kenya and abroad.",
+    "h1": "Website hosting and domain names explained",
+    "canonical": "https://devjohn.site/blog/website-hosting-and-domain-names-explained-for-business-owners/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "Website hosting and domain names explained",
+        "url": "/blog/website-hosting-and-domain-names-explained-for-business-owners/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/what-happens-when-your-website-is-not-maintained",
+    "title": "The Real Risks of an Unmaintained Website | Dev John",
+    "description": "What happens when you ignore website maintenance? Explore security breaches, broken checkout forms, lost Google rankings, and sudden hosting shutdowns.",
+    "h1": "What happens when your website is not maintained?",
+    "canonical": "https://devjohn.site/blog/what-happens-when-your-website-is-not-maintained/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "What happens when your website is not maintained?",
+        "url": "/blog/what-happens-when-your-website-is-not-maintained/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
+  },
+  {
+    "slug": "blog/how-to-improve-an-existing-business-website-without-rebuilding-everything",
+    "title": "Improve Your Website Without Rebuilding | Dev John Guide",
+    "description": "Practical ways to upgrade an existing website without a costly complete rebuild: speed fixes, mobile layout tuning, clearer CTAs, and technical SEO.",
+    "h1": "How to improve an existing business website",
+    "canonical": "https://devjohn.site/blog/how-to-improve-an-existing-business-website-without-rebuilding-everything/",
+    "breadcrumbs": [
+      {
+        "name": "Home",
+        "url": "/"
+      },
+      {
+        "name": "Blog",
+        "url": "/blog/"
+      },
+      {
+        "name": "How to improve an existing business website",
+        "url": "/blog/how-to-improve-an-existing-business-website-without-rebuilding-everything/"
+      }
+    ],
+    "schemaType": "Article",
+    "datePublished": "2026-11-01",
+    "dateModified": "2026-11-01",
+    "include": {
+      "pricing": false,
+      "form": false,
+      "stack": false
+    },
+    "indexable": true
   }
 ]
